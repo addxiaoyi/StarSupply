@@ -2,6 +2,12 @@
 
 更新日期：2026-11-29。接续分支：`codex/strategic-logistics`；仓库：<https://github.com/addxiaoyi/StarSupply>。
 
+2026-11-29 最新开发检查点为 [旧军限来源身份与完整清单 T23](upstream/development/LEGACY-MILITARY-SOURCE.md)。通过原权威 CAS 建立来源 UUID，完整读取当前与归档军事证据，保留原计划和历史精度；War 模块注册、停用和实例复验已接通。最终六批 359 项、22 个套件通过，5 个生产源、4 个测试源空目录编译；451 文件累计补丁独立正反应用与全部 3,916 个 src 核对一致。[验证证据](verification/workspace-military-source-development-20261129.json)
+
+旧军限仍待接入 Army 持久迁移、启动准入和已付款义务；来源历史完整性、安装见证与后端迁移连续性边界详见检查点。全部阶段继续进行，新成品、全仓构建和最终组合验证仍待完成。
+
+以下 T22 及更早内容记录历史检查点，已包含在 T23 累计补丁中。
+
 2026-11-29 最新开发检查点为 [条约完整重载与查询恢复 T22](upstream/development/TREATY-RELOAD.md)。完整校验后发布记录，重载失败期间查询及修改报告不可用，交错查询复验代次，管理员可用 `/war treatyrecovery reload` 恢复。最终六批 461 项、23 个测试套件通过，3 个生产源及 3 个测试源空目录编译，447 文件累计补丁正反应用与全部 3,912 个源文件核对一致。[验证证据](verification/workspace-treaty-reload-development-20261129.json)
 
 全部阶段继续进行中。旧军限持久迁移与 Army 启动准入、攻城、资金与玩法等剩余实现仍见下方清单。新成品、全仓构建和最终组合验证仍待完成。

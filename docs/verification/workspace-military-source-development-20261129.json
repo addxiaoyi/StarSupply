@@ -1,0 +1,710 @@
+{
+  "checkpoint": "military-source-development-20261129",
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "base": "9e380d62fd94cdc54f6f703ea09e14f575660f18",
+  "previous_checkpoint": "treaty-reload-development-20261129",
+  "patch": {
+    "path": "docs/upstream/development/military-source-20261129.patch",
+    "bytes": 5282309,
+    "sha256": "3ba498bcc63ce1e987eb2a2a17851ebe0279ad4f50713f786dadccea56d1b68c",
+    "file_diffs": 451
+  },
+  "source_changes_since_previous_checkpoint": [
+    {
+      "path": "src/main/java/dev/starcore/starcore/module/war/LegacyMilitarySource.java",
+      "bytes": 3622,
+      "sha256": "7f12358c1e41533154ed4928768e677afdc4ca316e0fe0e29d42281943443142",
+      "exists_in_previous_checkpoint": false
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/module/war/WarModule.java",
+      "bytes": 40766,
+      "sha256": "1606e7a3827b7d0686db1f106c24ae7fc40e5eac65d2e2f6fa13064472f83d6a",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/LegacyMilitaryInventory.java",
+      "bytes": 4434,
+      "sha256": "6d6a96e598ea5916cd2238e1f4548e95ee9aa1a313112fdeda263168270df421",
+      "exists_in_previous_checkpoint": false
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/WarAuthority.java",
+      "bytes": 34092,
+      "sha256": "a244135577dee38a79c722771bcb1641746090fea44df5b94286aae5f844a0b5",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/WarStateStorage.java",
+      "bytes": 28403,
+      "sha256": "db91225ee263e6d690ac320bc7495e2713537e66fdd51a714fd61cbc61e13808",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/module/war/LegacyMilitarySourceLifecycleTest.java",
+      "bytes": 3666,
+      "sha256": "2459ca6e3a0abad30f9cb36892ec642d66559f41db2f46b23bee6b87af7c1864",
+      "exists_in_previous_checkpoint": false
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/module/war/WarDeclarationModuleRecoveryTest.java",
+      "bytes": 20070,
+      "sha256": "022bf97cb5599967c2be615f51600e68b4ff8525c1928e624d7a9ac3d5c8b98d",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/war/LegacyMilitaryInventoryTest.java",
+      "bytes": 15258,
+      "sha256": "ecddec9e7bc9a7811df746706808894c2af262236fafa507a9a832f736fc6446",
+      "exists_in_previous_checkpoint": false
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/war/WarStorageDeleteFailureTest.java",
+      "bytes": 4172,
+      "sha256": "c2f025598ff9ed6f1dbf613e8f99a07953e972217b34f1e58aa26a40f3c4bf81",
+      "exists_in_previous_checkpoint": true
+    }
+  ],
+  "validation": {
+    "tests": 359,
+    "suites": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "deduplicated_by_class_and_case_name": true,
+    "batch_totals_match_xml_and_logs": true,
+    "batches": [
+      {
+        "name": "source",
+        "label": "military-source-source-01",
+        "tests": 53,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.module.war.LegacyMilitarySourceLifecycleTest",
+            "tests": 6,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-source-01\\TEST-dev.starcore.starcore.module.war.LegacyMilitarySourceLifecycleTest.xml",
+              "bytes": 22211,
+              "sha256": "d8dfe66ca407a9463b0930e2e09a62c8a150cd1f5d3b082bd29beb2e147c6a81"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.LegacyMilitaryInventoryTest",
+            "tests": 19,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-source-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryInventoryTest.xml",
+              "bytes": 32407,
+              "sha256": "6873415aaf0f9b05bec77344804a6b023d308a155d071489da8262814d46e5a0"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.LegacyMilitaryRecordCatalogTest",
+            "tests": 13,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-source-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordCatalogTest.xml",
+              "bytes": 23396,
+              "sha256": "036e9aaf7e520d4752063a35e5cea8486916d6558ee0268a5f8b02441da195b2"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.LegacyMilitaryRecordPersistenceTest",
+            "tests": 15,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-source-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordPersistenceTest.xml",
+              "bytes": 28031,
+              "sha256": "377d8a0c587766137daf2e5a89363bb50adb4f3eea03610790daf7ac32f81d1e"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-source-01.log",
+          "bytes": 12559,
+          "sha256": "efc46ddbe19e5a90ad2af016740c9c396a25518d45bb7202661fe462297711a7"
+        }
+      },
+      {
+        "name": "authority",
+        "label": "military-source-authority-02",
+        "tests": 71,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.WarDatabaseReadFailureTest",
+            "tests": 5,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-authority-02\\TEST-dev.starcore.starcore.war.WarDatabaseReadFailureTest.xml",
+              "bytes": 23078,
+              "sha256": "50389087614a5e1154c1f5cfc6453e3f75745f7a427305955d9c7cdcab1963e6"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarDisbandAdmissionTest",
+            "tests": 27,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-authority-02\\TEST-dev.starcore.starcore.war.WarDisbandAdmissionTest.xml",
+              "bytes": 30990,
+              "sha256": "4e667a63596d12447b6cea0f3b0d1611ca8c38bcbae0e877495de772f2a52d44"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarFileReadFailureTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-authority-02\\TEST-dev.starcore.starcore.war.WarFileReadFailureTest.xml",
+              "bytes": 22313,
+              "sha256": "1a78a3106c5edcb32a9a0a3301d8726be3b2d4806109e21a83c5a5bce2dd9c16"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarFileSaveIntegrationTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-authority-02\\TEST-dev.starcore.starcore.war.WarFileSaveIntegrationTest.xml",
+              "bytes": 21882,
+              "sha256": "dae298a626d9c16a5f9539f02d73a1407a348edf302b0af6eb2e01f65e319ab4"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarRetirementTest",
+            "tests": 23,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-authority-02\\TEST-dev.starcore.starcore.war.WarRetirementTest.xml",
+              "bytes": 30568,
+              "sha256": "c0c78dcc4e1e424c96682a22befb664942bee62eaef25d143bae53d5b0cced00"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarStorageBackendTest",
+            "tests": 10,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-authority-02\\TEST-dev.starcore.starcore.war.WarStorageBackendTest.xml",
+              "bytes": 22879,
+              "sha256": "b7f159896242def9f9480c8c489ab0900099a9c8ef2b7ce3929128cd3023908c"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarStorageDeleteFailureTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-authority-02\\TEST-dev.starcore.starcore.war.WarStorageDeleteFailureTest.xml",
+              "bytes": 21906,
+              "sha256": "df1a9fe81b54901fd161fbf1cff9911e506158a7af5b5bee8829e14500945fb7"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-authority-02.log",
+          "bytes": 12704,
+          "sha256": "ae4197f050e29aa4a26ba5fd1f931b0d18c8a560ff7f84cfc4102cd85f43937a"
+        }
+      },
+      {
+        "name": "module",
+        "label": "military-source-module-01",
+        "tests": 32,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.module.war.WarDeclarationModuleRecoveryTest",
+            "tests": 24,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-module-01\\TEST-dev.starcore.starcore.module.war.WarDeclarationModuleRecoveryTest.xml",
+              "bytes": 55861,
+              "sha256": "a876f1f58b6da8431d6d25b58ab5f19e1cb5c08dc1cad2b057e2684383319a31"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.module.war.WarModuleAuthorityTest",
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-module-01\\TEST-dev.starcore.starcore.module.war.WarModuleAuthorityTest.xml",
+              "bytes": 24756,
+              "sha256": "ffd62bb0c8e14d3f682676473ab2efb54143ef4e9c3c414dd051f31987a69e6c"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.module.war.WarModuleMirrorLifecycleTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-module-01\\TEST-dev.starcore.starcore.module.war.WarModuleMirrorLifecycleTest.xml",
+              "bytes": 21473,
+              "sha256": "dcbe013675c9936e00da6d69a39adf1b0bb39db6af5c443c90759d11169bf494"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.module.war.WarModuleRecoveryCleanupTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-module-01\\TEST-dev.starcore.starcore.module.war.WarModuleRecoveryCleanupTest.xml",
+              "bytes": 21434,
+              "sha256": "ef6628a0228d5968f9312c309a4fd3d006198d29bb41edbb02392bd72bf42c52"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-module-01.log",
+          "bytes": 32485,
+          "sha256": "37154e1091fda57352aaf7af5d11ae5b09b9cfe07556e47814351fe211b82b1a"
+        }
+      },
+      {
+        "name": "protocol",
+        "label": "military-source-protocol-01",
+        "tests": 114,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.WarDeclarationRecoveryTest",
+            "tests": 57,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-protocol-01\\TEST-dev.starcore.starcore.war.WarDeclarationRecoveryTest.xml",
+              "bytes": 77132,
+              "sha256": "a1c8a7f26b183aee65e2f3703ca82c638d95230814a98f7305e14872de282c29"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarSettlementAdmissionTest",
+            "tests": 30,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-protocol-01\\TEST-dev.starcore.starcore.war.WarSettlementAdmissionTest.xml",
+              "bytes": 33334,
+              "sha256": "12761081989b47e367984e2ef6c562e78cce011aa502072e8af08af64f2b1342"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarSettlementCancellationTest",
+            "tests": 12,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-protocol-01\\TEST-dev.starcore.starcore.war.WarSettlementCancellationTest.xml",
+              "bytes": 26768,
+              "sha256": "51d0fbff1632c580795ce32e62b08838e6caaf04ed1aa6446afb23d76e90f3dc"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.WarSettlementFileCapacityTest",
+            "tests": 15,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-protocol-01\\TEST-dev.starcore.starcore.war.WarSettlementFileCapacityTest.xml",
+              "bytes": 23664,
+              "sha256": "0af68687279ab0d77b5a74bb58d04b18f1aac90973cec85a8f8d0f6c5b1c288d"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-protocol-01.log",
+          "bytes": 50879,
+          "sha256": "026687eb692f4cb5b93a51d045c6e0e1389505ec155a0488dd05a931d5cb3a4a"
+        }
+      },
+      {
+        "name": "military",
+        "label": "military-source-military-01",
+        "tests": 88,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.MilitaryTreatyLiftProductionTest",
+            "tests": 24,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-military-01\\TEST-dev.starcore.starcore.war.MilitaryTreatyLiftProductionTest.xml",
+              "bytes": 88361,
+              "sha256": "720a69c2801bae55cb9da806699fae803f76a490a919ba6642dc43d694b17c13"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.MilitaryTreatyProductionTest",
+            "tests": 64,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-military-01\\TEST-dev.starcore.starcore.war.MilitaryTreatyProductionTest.xml",
+              "bytes": 215337,
+              "sha256": "4fa8927bcea983db83febaf520b2cd400156b88875efa09eb09671f5dfc15f7f"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-military-01.log",
+          "bytes": 235448,
+          "sha256": "5cb465c1df1bf894fa2a4c06767041b79080af3fc1a896c08ce8b6b57d959eb6"
+        }
+      },
+      {
+        "name": "api",
+        "label": "military-source-api-01",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.api.PublicApiCompatibilityTest",
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-final-reports\\military-source-api-01\\TEST-dev.starcore.starcore.api.PublicApiCompatibilityTest.xml",
+              "bytes": 21078,
+              "sha256": "a6fcf8ace72d784c6e5638b5df74eea011b0ae518b4e87289866def8d9bc52d4"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-api-01.log",
+          "bytes": 1291,
+          "sha256": "e5d00742daec342dfd48897cf433f6302b2622e88e366f19b1c2e4de7db47a10"
+        }
+      }
+    ],
+    "compilation": {
+      "main": {
+        "label": "military-source-main-01",
+        "kind": "main",
+        "baseline": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-capture-01.json",
+        "source_count": 5,
+        "class_count": 12,
+        "sources": [
+          "src/main/java/dev/starcore/starcore/module/war/LegacyMilitarySource.java",
+          "src/main/java/dev/starcore/starcore/module/war/WarModule.java",
+          "src/main/java/dev/starcore/starcore/war/LegacyMilitaryInventory.java",
+          "src/main/java/dev/starcore/starcore/war/WarAuthority.java",
+          "src/main/java/dev/starcore/starcore/war/WarStateStorage.java"
+        ],
+        "source_sha256": {
+          "src/main/java/dev/starcore/starcore/module/war/LegacyMilitarySource.java": "7f12358c1e41533154ed4928768e677afdc4ca316e0fe0e29d42281943443142",
+          "src/main/java/dev/starcore/starcore/module/war/WarModule.java": "1606e7a3827b7d0686db1f106c24ae7fc40e5eac65d2e2f6fa13064472f83d6a",
+          "src/main/java/dev/starcore/starcore/war/LegacyMilitaryInventory.java": "6d6a96e598ea5916cd2238e1f4548e95ee9aa1a313112fdeda263168270df421",
+          "src/main/java/dev/starcore/starcore/war/WarAuthority.java": "a244135577dee38a79c722771bcb1641746090fea44df5b94286aae5f844a0b5",
+          "src/main/java/dev/starcore/starcore/war/WarStateStorage.java": "db91225ee263e6d690ac320bc7495e2713537e66fdd51a714fd61cbc61e13808"
+        },
+        "arguments": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-main-01.args",
+          "bytes": 5479,
+          "sha256": "192f58d4c15245a65fa1e7035625bc3ceb306db310e132dc19b87579d0c0658b"
+        },
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-main-01.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "class_manifest": [
+          {
+            "path": "dev/starcore/starcore/module/war/LegacyMilitarySource$Inventory.class",
+            "sha256": "f8713950079a86a6d2bb68bfd45414a98274f1fddede0cf7cba228ddf8791530"
+          },
+          {
+            "path": "dev/starcore/starcore/module/war/LegacyMilitarySource$RestrictionEvidence.class",
+            "sha256": "c29d9e3ad5123491125c7c9aef807d40906d1111d593d9bd3ec88639640cff27"
+          },
+          {
+            "path": "dev/starcore/starcore/module/war/LegacyMilitarySource$TermEvidence.class",
+            "sha256": "aba625877390454ea9267f636b4a41b4e02acfe4a475db82b2b3b440eec0ac6d"
+          },
+          {
+            "path": "dev/starcore/starcore/module/war/LegacyMilitarySource$TreatyEvidence.class",
+            "sha256": "dd7167d870b33368c237b98121bc5646bb75b98622ed29de75eb9eea86169ba1"
+          },
+          {
+            "path": "dev/starcore/starcore/module/war/LegacyMilitarySource.class",
+            "sha256": "3d3c07932ba8c987416a07aa3e816a560a92ba23ebef3661a9c6b26b14d2b696"
+          },
+          {
+            "path": "dev/starcore/starcore/module/war/WarModule.class",
+            "sha256": "3a54eee05f057b80ed1234997cb17e178460e6a9181efa070847384814cefca9"
+          },
+          {
+            "path": "dev/starcore/starcore/war/LegacyMilitaryInventory.class",
+            "sha256": "13308aa660b45bd92d7bde4390d9549457962f1628e83cb3452c87235ba42a82"
+          },
+          {
+            "path": "dev/starcore/starcore/war/WarAuthority.class",
+            "sha256": "7f673e6120d509ba1dadeaa5ab32ac7ba21ccac87ca6d10eb73e2eac7422512c"
+          },
+          {
+            "path": "dev/starcore/starcore/war/WarStateStorage$1.class",
+            "sha256": "09de3314f60207fd687fbdf086888f86fd77f8e176ec0c6112541ea5a7f7dc3d"
+          },
+          {
+            "path": "dev/starcore/starcore/war/WarStateStorage$SettlementEndResult.class",
+            "sha256": "721befb0fc115be17932572c38926f1d487c4cc1313b99fdb9390eea7ed62019"
+          },
+          {
+            "path": "dev/starcore/starcore/war/WarStateStorage$WarRecord.class",
+            "sha256": "397c4790772b66ad0ab5f1e0e9080a3a03bde1b958e8303dc71d2e2f4e79e645"
+          },
+          {
+            "path": "dev/starcore/starcore/war/WarStateStorage.class",
+            "sha256": "fa72c51cbebf248be336b24b0fd05973c5233d0af731ed08f52707bca550eb65"
+          }
+        ],
+        "all_changed_sources_compiled": true,
+        "fresh_class_bytes_equal_final_test_classpath": true
+      },
+      "test": {
+        "label": "military-source-test-03",
+        "kind": "test",
+        "baseline": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-capture-01.json",
+        "source_count": 4,
+        "class_count": 4,
+        "sources": [
+          "src/test/java/dev/starcore/starcore/module/war/LegacyMilitarySourceLifecycleTest.java",
+          "src/test/java/dev/starcore/starcore/module/war/WarDeclarationModuleRecoveryTest.java",
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryInventoryTest.java",
+          "src/test/java/dev/starcore/starcore/war/WarStorageDeleteFailureTest.java"
+        ],
+        "source_sha256": {
+          "src/test/java/dev/starcore/starcore/module/war/LegacyMilitarySourceLifecycleTest.java": "2459ca6e3a0abad30f9cb36892ec642d66559f41db2f46b23bee6b87af7c1864",
+          "src/test/java/dev/starcore/starcore/module/war/WarDeclarationModuleRecoveryTest.java": "022bf97cb5599967c2be615f51600e68b4ff8525c1928e624d7a9ac3d5c8b98d",
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryInventoryTest.java": "ecddec9e7bc9a7811df746706808894c2af262236fafa507a9a832f736fc6446",
+          "src/test/java/dev/starcore/starcore/war/WarStorageDeleteFailureTest.java": "c2f025598ff9ed6f1dbf613e8f99a07953e972217b34f1e58aa26a40f3c4bf81"
+        },
+        "arguments": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-test-03.args",
+          "bytes": 5490,
+          "sha256": "24750d68272c8a23b8ee824cd9bed58556622d17f50a6fddefb0294f9b44348d"
+        },
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-test-03.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "class_manifest": [
+          {
+            "path": "dev/starcore/starcore/module/war/LegacyMilitarySourceLifecycleTest.class",
+            "sha256": "c381bc17ac1cf4f765159297913f72a37d94a0d13f137f192c8286fc3f8057bf"
+          },
+          {
+            "path": "dev/starcore/starcore/module/war/WarDeclarationModuleRecoveryTest.class",
+            "sha256": "e3ffff0770c56da148e7e0c1d735b3e7f3427c01b071631ebeac8934d4e3fa85"
+          },
+          {
+            "path": "dev/starcore/starcore/war/LegacyMilitaryInventoryTest.class",
+            "sha256": "9cf5d957138ec80f94a003f835a7ab424b1e3e38c10d79ad4bf6dfae9e031584"
+          },
+          {
+            "path": "dev/starcore/starcore/war/WarStorageDeleteFailureTest.class",
+            "sha256": "ec936d5cbff21cb15d079bc2343003afd665ead1171ec95cde080a2ddb07628c"
+          }
+        ],
+        "all_changed_sources_compiled": true,
+        "fresh_class_bytes_equal_final_test_classpath": true
+      }
+    },
+    "formatting": {
+      "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-format-04.log",
+      "bytes": 1073,
+      "sha256": "269a294ca5cf53474a259fd2b20fdab050a225f247f7608200325e3c53064404"
+    },
+    "api": {
+      "baseline_update_used": false,
+      "source_baseline": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\docs\\api\\starcore-api-v1.txt",
+        "bytes": 339441,
+        "sha256": "d758cfabc32cc27b6fb18bd1be835131eb4bd1bd8b1a32e09099b20525b8d1df"
+      }
+    }
+  },
+  "replay": {
+    "method": "independent Git indexes, all replayed blobs verified; reverse replay equals base tree",
+    "directory": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-replay-02.index",
+    "forward_check": true,
+    "reverse_check": true,
+    "diff_check": true,
+    "forward_tree": "eb87cf73ea3bf7350b76a285ef002765582b3666",
+    "reverse_tree": "fcc78ac4704a2432b2c24c305d504fa6d5077c8b",
+    "all_src_file_count": 3916,
+    "src_api_pom_aggregate_sha256": "221fd5c83860f52ceac3e715175a376746fef5b2244458efc430a79ff4213f00",
+    "all_source_bytes_equal_after_lf_normalization": true
+  },
+  "capture_evidence": {
+    "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-capture-02.json",
+    "bytes": 851613,
+    "sha256": "9e2271bfb4b7d8ae08078be948feac4f3c603f42dfed6fe16355abd6239421dd"
+  },
+  "scope": {
+    "durable_war_source_identity_initialized_by_original_authority_cas": true,
+    "identity_changes_rejected_on_observation_and_commit": true,
+    "full_inventory_includes_archived_treaties_and_retired_nations": true,
+    "original_records_terms_plans_and_millisecond_fields_retained": true,
+    "immutable_detached_inventory": true,
+    "no_old_plan_execution_or_automatic_adoption": true,
+    "actual_war_module_registration_and_cleanup_tested": true,
+    "source_lifecycle_registration_and_generation_rechecked": true,
+    "new_release_jars_or_review_zip": false,
+    "full_clean_build": false,
+    "actual_mysql_server_tested": false,
+    "sql_multiprocess_tested": false,
+    "server_started": false,
+    "world_or_player_saves_modified": false,
+    "all_stages_complete": false
+  },
+  "runtime": {
+    "jdk": "21.0.13.1+2",
+    "maven": "3.9.16",
+    "test_batches_serial": true,
+    "javac_heap_mib": 96,
+    "surefire_in_process_heap_mib": 96,
+    "processors": 1,
+    "gc": "SerialGC",
+    "mockito_explicit_agent": true
+  },
+  "excluded_attempts": [
+    {
+      "label": "military-source-focused-01",
+      "reason": "Superseded by current batch and backend selection tests plus real WarModule registration verification",
+      "report_directory": "target/military-source-initial-reports/military-source-focused-01",
+      "log": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-focused-01.log",
+        "bytes": 3157,
+        "sha256": "0430ea0ee55eed7f3d97d3025867a5bce311c8f252db6bc9cc3567e8372aaf61"
+      },
+      "reports": [
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-focused-01\\TEST-dev.starcore.starcore.module.war.LegacyMilitarySourceLifecycleTest.xml",
+          "bytes": 22075,
+          "sha256": "15976e9fed9b87802d96f7a48f4449f1899713823bac3a2eda1b68cc6ca873a7"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-focused-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryInventoryTest.xml",
+          "bytes": 26090,
+          "sha256": "78d3b18d6fab3ec73bd439ea2f48608247dcbda61fb86d79225a32c6b700270d"
+        }
+      ],
+      "included_in_final_pass_total": false
+    },
+    {
+      "label": "military-source-authority-01",
+      "reason": "Inherited deletion test expected an obsolete exception message. Current WarRowVersion already rejects archived identity reuse; assertion updated and original source identity checks added.",
+      "report_directory": "target/military-source-initial-reports/military-source-authority-01",
+      "log": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-military-source-authority-01.log",
+        "bytes": 36818,
+        "sha256": "b37274aeb4412553669fb386b9afd184dddfabed43c6fbf5cb52882ff9da86b2"
+      },
+      "reports": [
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-authority-01\\TEST-dev.starcore.starcore.war.WarDatabaseReadFailureTest.xml",
+          "bytes": 23145,
+          "sha256": "e7151ebce3642ad9c5aae3f9c2a3cf703e759524f1708a24fc28ad2c6d7f3b14"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-authority-01\\TEST-dev.starcore.starcore.war.WarDisbandAdmissionTest.xml",
+          "bytes": 31058,
+          "sha256": "b6190d78af1e7e36d1bf4732f7dda8886f0c82975ecedecfe088509b36565307"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-authority-01\\TEST-dev.starcore.starcore.war.WarFileReadFailureTest.xml",
+          "bytes": 22381,
+          "sha256": "86fe052442aa2b460749ae6847303ac4306604b0355bcf7f5af593b7a79e7f8f"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-authority-01\\TEST-dev.starcore.starcore.war.WarFileSaveIntegrationTest.xml",
+          "bytes": 21950,
+          "sha256": "6d808a2dbb2b5fc4657380947f2094f9f4a2dbf438267ee7520285edfc07a1ca"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-authority-01\\TEST-dev.starcore.starcore.war.WarRetirementTest.xml",
+          "bytes": 30638,
+          "sha256": "b4f02bc900a645fa6d07842bd6d008f7148fb53c59958b9fd2e35d59a5e68e13"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-authority-01\\TEST-dev.starcore.starcore.war.WarStorageBackendTest.xml",
+          "bytes": 22947,
+          "sha256": "7932ba78cb6ecb8604195c2b9de07481a422bf75ba235267cdb5a68501e916a3"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-source-initial-reports\\military-source-authority-01\\TEST-dev.starcore.starcore.war.WarStorageDeleteFailureTest.xml",
+          "bytes": 45455,
+          "sha256": "c7e80362347526d5049816958179d2efea995f1fa9a5d247edf1f74372e81ecb"
+        }
+      ],
+      "included_in_final_pass_total": false
+    }
+  ],
+  "excluded_compilation_attempts": [],
+  "known_open": [
+    "The source identity marks the current confirmed authority at first inventory request. It does not prove the completeness of history lost before that request.",
+    "No independent War installation witness exists yet. Restoring the authority together with all external receiver evidence cannot be detected by this identity alone.",
+    "Backend migration is not certified for a future receiver revision binding. Existing file-to-SQL import may reset the shared revision and must fail closed or gain an explicit continuity protocol before adoption.",
+    "Inventory preserves complete original evidence including missing per-term records. It does not approve legacy plans, re-run UUID-only disbands, import Army constraints, or gate Army startup.",
+    "Concurrent initialization uses two instances in one JVM; SQL multiprocess and actual MySQL remain untested.",
+    "Bukkit and lifecycle tests use doubles. No server or client acceptance is claimed.",
+    "An inherited test asserted an obsolete exception message; the initial failure log and reports remain separate. Current assertion verifies archived identity rejection plus source identity and deletion durability.",
+    "Legacy military adoption, startup readiness, over-limit handling, siege, money protocols, navy transport, wounded return, doctrine, budget, module audits and archival remain open.",
+    "Full clean Core build, new release artifacts, final Core plus Supply regression and user-deferred Paper/Folia acceptance remain open."
+  ]
+}
