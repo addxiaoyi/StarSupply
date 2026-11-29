@@ -1,5 +1,9 @@
 # StarCore 攻城财政依赖与部署生命周期修复
 
+2026-11-29 最新开发检查点为 [旧军事限制记录保留 T21](development/LEGACY-MILITARY-RECORDS.md)：按原限制UUID保留同一国家全部旧记录和已解除历史，稳定查询最严格有效限制；校验原归属、重复/冲突ID、原JSON字段和nation键侧记录，损坏或孤立旧军限拒绝加载。最终五批320项/22个suite通过，5个生产源和3个测试源空目录编译；447文件累计补丁正反应用后3,912个src及API/pom一致，见[证据](../verification/workspace-legacy-military-records-development-20261129.json)。本阶段不等于旧军限迁移或Army执行。**全部阶段尚未完成。** 下一步完整旧军限迁移、攻城及其余资金/玩法/模块/归档。未构建新JAR或启动服务器；累计补丁替代旧补丁，不能叠加。
+
+以下 T20 及更早记录为历史检查点，已包含在 T21 累计补丁中。
+
 2026-11-29 最新开发检查点为 [军事和约权限化解除 T20](development/MILITARY-TREATY-LIFTING.md)：管理员完整UUID查询/解除入口接通，来源完整APPLIED/RELEASED向量及接收器复读后保存稳定解除回执，重试保留原编号/时间、原效果与裁军墓碑，其他军限继续生效；旧军限查询返回独立副本。最终六批1969项/133个suite通过，7个生产源和3个测试源空目录编译；444文件累计补丁正反应用后3,909个src及API/pom一致，见[证据](../verification/workspace-military-treaty-lifting-development-20261129.json)。**全部阶段尚未完成。** 下一步旧军限迁移、攻城及其余资金/玩法/模块/归档。未构建新JAR或启动服务器；累计补丁替代旧补丁，不能叠加。
 
 以下 T19 及更早记录为历史检查点，已包含在 T20 累计补丁中。

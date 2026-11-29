@@ -1,0 +1,654 @@
+{
+  "checkpoint": "legacy-military-records-development-20261129",
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "base": "9e380d62fd94cdc54f6f703ea09e14f575660f18",
+  "previous_checkpoint": "military-treaty-lifting-development-20261129",
+  "patch": {
+    "path": "docs/upstream/development/legacy-military-records-20261129.patch",
+    "bytes": 5228053,
+    "sha256": "0f1f86a1276ad01ea5734369acef49b46452bc0f1c1cd2755e2cde10c7e9e14f",
+    "file_diffs": 447
+  },
+  "source_changes_since_previous_checkpoint": [
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/LegacyMilitaryRecordCatalog.java",
+      "bytes": 5148,
+      "sha256": "f19f03f999b63346ab37bd049c88c8fc0aa22eae824be4d679ed79b1123a38a5",
+      "exists_in_previous_checkpoint": false
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/PeaceTreatyPersistence.java",
+      "bytes": 16398,
+      "sha256": "34c9126c993655eeb1d7ea7e3e6c826965fe097f3830eb85b86e27861c81d80f",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/PeaceTreatyService.java",
+      "bytes": 98505,
+      "sha256": "bfc228bbe73a67a7ff9cb0236d75b8e716c2cccbb7398f0c6108552d6bc86673",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/PeaceTreatyStateCodec.java",
+      "bytes": 21525,
+      "sha256": "b7bca080cd88ff2c2463984a04ac6970b6f45da871fb4573edcebc847a586126",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/PeaceTreatyTermExecutor.java",
+      "bytes": 16827,
+      "sha256": "29d9d87d972f431c0d6db0603af0d9832d886e3db1875fc20eb3051284197bc3",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordCatalogTest.java",
+      "bytes": 7182,
+      "sha256": "f57598267e5b183b4d6779464d54ffedb0cc9dc5a01698c2de244b39810d3b95",
+      "exists_in_previous_checkpoint": false
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.java",
+      "bytes": 11247,
+      "sha256": "44971e299fbd08476b97c7b14a2c8d0d6ae267f1c43758af798c960760695c69",
+      "exists_in_previous_checkpoint": false
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/war/PeaceTreatyPersistenceContractTest.java",
+      "bytes": 27114,
+      "sha256": "f19fb048feb761dc23da33666ce50397e8ce79b9c67cec8f2723ebba146bba3b",
+      "exists_in_previous_checkpoint": true
+    }
+  ],
+  "validation": {
+    "tests": 320,
+    "suites": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "deduplicated_by_class_and_case_name": true,
+    "batch_totals_match_xml_and_logs": true,
+    "batches": [
+      {
+        "name": "records",
+        "label": "legacy-military-records-records-01",
+        "tests": 44,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.LegacyMilitaryRecordCatalogTest",
+            "tests": 13,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-records-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordCatalogTest.xml",
+              "bytes": 23443,
+              "sha256": "8e2aa957d70c3cd169f74cd2aeef68e58b8426058f7ca8ca25e1313ebe00de5f"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.LegacyMilitaryRecordPersistenceTest",
+            "tests": 14,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-records-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordPersistenceTest.xml",
+              "bytes": 27681,
+              "sha256": "7fca057cc5635989c2cb5d36381c09be720d01609755ced54ed8e4badc03dce0"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyPersistenceContractTest",
+            "tests": 17,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-records-01\\TEST-dev.starcore.starcore.war.PeaceTreatyPersistenceContractTest.xml",
+              "bytes": 25315,
+              "sha256": "4493bd4fbfd2c61bff2385a4edfd01a79f8dd54f36a7347fa2f0ed74a1a086df"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-legacy-military-records-records-01.log",
+          "bytes": 6326,
+          "sha256": "4c4312944334297e8f4784f9943cec4f03756a925fce0f568b4e20b1ac466c0e"
+        }
+      },
+      {
+        "name": "contracts",
+        "label": "legacy-military-records-contracts-01",
+        "tests": 201,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.module.war.command.WarCommandPeaceTreatyTest",
+            "tests": 72,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.module.war.command.WarCommandPeaceTreatyTest.xml",
+              "bytes": 34437,
+              "sha256": "e9b4c35339ea6df57f9f1914c92de2c5e315256a68cc8ce0675569ee779e17ab"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.module.war.command.WarCommandTreatyRecoveryTest",
+            "tests": 33,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.module.war.command.WarCommandTreatyRecoveryTest.xml",
+              "bytes": 27538,
+              "sha256": "eea67d6008336154663e70cf4ee3d2892b8ed13b4698c448c80514a24ca1e7a6"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyBatchTest",
+            "tests": 24,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyBatchTest.xml",
+              "bytes": 25542,
+              "sha256": "881b409f225061e7595706475bb309521998c79b695e9011633f2b1a09a4b279"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyRetirementIntegrationTest",
+            "tests": 16,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyRetirementIntegrationTest.xml",
+              "bytes": 57246,
+              "sha256": "ecd7f614232b323283b65d51e426b35bc39bab2bffbb96f69488bb80011bb4e3"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyServiceContractTest",
+            "tests": 21,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyServiceContractTest.xml",
+              "bytes": 50824,
+              "sha256": "7fd7ab4e65eb16b27c6c828217b23140fce5353594240c38834e06abd182f966"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatySettlementDurabilityTest",
+            "tests": 3,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatySettlementDurabilityTest.xml",
+              "bytes": 23146,
+              "sha256": "f13b1b67b389b773e11957ef41f1d4af67ed70289de6ad40b596611d57733121"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyStateCodecTest",
+            "tests": 14,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyStateCodecTest.xml",
+              "bytes": 24088,
+              "sha256": "ec2283f9d29dcb7b12b5240235becb595811d844549e09fc9458ae25dfbfb90d"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyTest.xml",
+              "bytes": 24230,
+              "sha256": "7f2ad76de1e619eada24ef127d337f167a64b3f5ab5b079c08adc13f770699f3"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-legacy-military-records-contracts-01.log",
+          "bytes": 57983,
+          "sha256": "3058a7ad67467086aa2094e18f819d1f9f2b7dab6dd27256c4983c726576e006"
+        }
+      },
+      {
+        "name": "lifting",
+        "label": "legacy-military-records-lifting-01",
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.MilitaryTreatyLiftProductionTest",
+            "tests": 24,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-lifting-01\\TEST-dev.starcore.starcore.war.MilitaryTreatyLiftProductionTest.xml",
+              "bytes": 87608,
+              "sha256": "c7768f644bcbbb8cc2c3819259904fab70c7609ea7b35a2b4b0a65bdf892a692"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-legacy-military-records-lifting-01.log",
+          "bytes": 60565,
+          "sha256": "e45f5612e6ee9be9b8add5d2d3dc3a1e4cd0c0d32d62251a1bf5780328553800"
+        }
+      },
+      {
+        "name": "composition",
+        "label": "legacy-military-records-composition-01",
+        "tests": 20,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.CuboidTreatyProductionTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-composition-01\\TEST-dev.starcore.starcore.war.CuboidTreatyProductionTest.xml",
+              "bytes": 32894,
+              "sha256": "c7d32a4d0a9a5f65443649e64a09491c3ed4561a665dd45e0bb13acc3d616ad7"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.FoundationTreatyProductionTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-composition-01\\TEST-dev.starcore.starcore.war.FoundationTreatyProductionTest.xml",
+              "bytes": 32915,
+              "sha256": "7c1dcf2f41ad8eca78832559a306170b690feb77ad01a935e3616fab3d301508"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.MilitaryTreatyProductionTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-composition-01\\TEST-dev.starcore.starcore.war.MilitaryTreatyProductionTest.xml",
+              "bytes": 33320,
+              "sha256": "069b0a6ea539a334dfde9bcd544c3e2ab2e4539d24613090e3e2ea0cc7e21f8a"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.MixedFoundationTreatyProductionTest",
+            "tests": 12,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-composition-01\\TEST-dev.starcore.starcore.war.MixedFoundationTreatyProductionTest.xml",
+              "bytes": 56676,
+              "sha256": "1bb8a97095c035529a8c159c58c09478c6e0121e31d5eaa92c891ab1567b34b4"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.MixedTerritoryTreatyProductionTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-composition-01\\TEST-dev.starcore.starcore.war.MixedTerritoryTreatyProductionTest.xml",
+              "bytes": 28047,
+              "sha256": "c69d0483d9fcd409cec92e725a307fcadc5ec4a5504246178508c6e4319c3c58"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-legacy-military-records-composition-01.log",
+          "bytes": 67545,
+          "sha256": "e66b2b2458d7f09cbcb9a6c1d173353c9edee7d59be4a7e3d80a797a51b27f8d"
+        }
+      },
+      {
+        "name": "persistence",
+        "label": "legacy-military-records-persistence-01",
+        "tests": 31,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.api.PublicApiCompatibilityTest",
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-persistence-01\\TEST-dev.starcore.starcore.api.PublicApiCompatibilityTest.xml",
+              "bytes": 21692,
+              "sha256": "8bccb951c5318378c75c45d6ce538f4ab66ca20d6ea7a253760bd7f7a615f20f"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.AsyncPersistenceFailureTest",
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-persistence-01\\TEST-dev.starcore.starcore.core.persistence.AsyncPersistenceFailureTest.xml",
+              "bytes": 23632,
+              "sha256": "2f6852d067ed43e45c54cbe4175992f2c6a729a79a94aaef35fc4b6131f856a7"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.AtomicFilePersistenceCoverageTest",
+            "tests": 22,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-persistence-01\\TEST-dev.starcore.starcore.core.persistence.AtomicFilePersistenceCoverageTest.xml",
+              "bytes": 24700,
+              "sha256": "b9f5ec4239f92312395255e132769862bd4f44200cfe5044b585f3b5ab467e52"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.AtomicFilePersistenceTest",
+            "tests": 5,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-persistence-01\\TEST-dev.starcore.starcore.core.persistence.AtomicFilePersistenceTest.xml",
+              "bytes": 22388,
+              "sha256": "6ebb64c21af1d6f0534e2227869379687ca8af117d538a90c47252802e899fec"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.PersistenceServiceAtomicRecoveryTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-final-reports\\legacy-military-records-persistence-01\\TEST-dev.starcore.starcore.core.persistence.PersistenceServiceAtomicRecoveryTest.xml",
+              "bytes": 21937,
+              "sha256": "d73b006f32b00efff825513f576a6868ebc25ca4d84bff376409246a1fe82724"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-legacy-military-records-persistence-01.log",
+          "bytes": 4217,
+          "sha256": "b6daed163f8b1861ae521eb96be9fe3602382fbce1bc9c264ce3603a97040c3a"
+        }
+      }
+    ],
+    "compilation": {
+      "main": {
+        "label": "legacy-military-records-main-02",
+        "kind": "main",
+        "baseline": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-lift-capture-01.json",
+        "source_count": 5,
+        "class_count": 18,
+        "sources": [
+          "src/main/java/dev/starcore/starcore/war/LegacyMilitaryRecordCatalog.java",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyPersistence.java",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyService.java",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyStateCodec.java",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyTermExecutor.java"
+        ],
+        "source_sha256": {
+          "src/main/java/dev/starcore/starcore/war/LegacyMilitaryRecordCatalog.java": "f19f03f999b63346ab37bd049c88c8fc0aa22eae824be4d679ed79b1123a38a5",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyPersistence.java": "34c9126c993655eeb1d7ea7e3e6c826965fe097f3830eb85b86e27861c81d80f",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyService.java": "bfc228bbe73a67a7ff9cb0236d75b8e716c2cccbb7398f0c6108552d6bc86673",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyStateCodec.java": "b7bca080cd88ff2c2463984a04ac6970b6f45da871fb4573edcebc847a586126",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyTermExecutor.java": "29d9d87d972f431c0d6db0603af0d9832d886e3db1875fc20eb3051284197bc3"
+        },
+        "arguments": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-main-02.args",
+          "bytes": 5411,
+          "sha256": "c8ab10228d23189ddf7324c8dbb7b6b93e63d29ba1f2a73ead1a28545525cfb6"
+        },
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-main-02.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "class_manifest": [
+          {
+            "path": "dev/starcore/starcore/war/LegacyMilitaryRecordCatalog.class",
+            "sha256": "cb718e7255e498ce4b29ee7661840dcb0bcde9f3b1e05bdfcacd8d6a85d772a7"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyPersistence.class",
+            "sha256": "17f5fe8b9c3f179f79f2e012204291e2b2f671292a751150ddfabc7805dea684"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$MilitaryRestriction.class",
+            "sha256": "d151709bca28e60ff2f5729e5de0cd46f80cd8c95f929bf1ede96daddfb0829b"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$PeaceTreatyConfig.class",
+            "sha256": "b4d48cab1f27c79142cf3f2fd1bc8e2f9fbd087f6879fabfcffddf73e9725d99"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$PoliticalRestriction.class",
+            "sha256": "950a640ad233707085503aa5fbca1f851f72b19db1313412e10353e0d2a35eb5"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$ResourceTributeRecord.class",
+            "sha256": "5713197e27d8b8a75fcd8867ec8572dd6797faca903a5b7011d289b502171c39"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$TreatyOperation.class",
+            "sha256": "1020cb825d241a55035ec31e0cbb68cde7e32d200c8f14c818fd776e31a9a202"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService.class",
+            "sha256": "a7550651de5a3824317605d1864a9b5818a774a8ac56bf5b85053a165480109f"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$BatchDto.class",
+            "sha256": "9b6af6e3a9620c25180895e3a1ee43152905b06c5535c2e71bdf316a47f648a8"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$Decoded.class",
+            "sha256": "2ec9eaf7187b6de7c9a7434275f680af32f5fc38c6dfb311f0e932d036658d88"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$ExecutionDto.class",
+            "sha256": "84ef0e6de10445401e745bfe2f9fec0329abc979320e561e2974240d092fd0b8"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$PaymentDto.class",
+            "sha256": "bae80d8e19f032d8da574f3b881089087123b240962f9d3778b2fc79af33f659"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$SnapshotDto.class",
+            "sha256": "786c4f80cbdec71580117cc7c4e6637d340915e7d06a008c2361a205bce167b5"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$StepDto.class",
+            "sha256": "00a14327e9e712f044f0a0f05554d42a4cc61d59662fb5425e8c2725c5e0663b"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$TermDto.class",
+            "sha256": "209a3207573f0e395190e7511963ea24cc205ad96ead58891e5c6d4af6515f81"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec$TreatyDto.class",
+            "sha256": "67cb164c085fa0dbf7c4943db86c7d44a71a977041f4282d9aecca5e5698156a"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyStateCodec.class",
+            "sha256": "24d1776883be0ed69e4003a860734836a2fc52b043aa9a6d9bb0ed1733069ffb"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyTermExecutor.class",
+            "sha256": "ac87333cb71b9b36f2744a6bfb6efa6920b57dacac45cacf22c9ca118e44967d"
+          }
+        ],
+        "all_changed_sources_compiled": true,
+        "fresh_class_bytes_equal_final_test_classpath": true
+      },
+      "test": {
+        "label": "legacy-military-records-test-02",
+        "kind": "test",
+        "baseline": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\military-lift-capture-01.json",
+        "source_count": 3,
+        "class_count": 3,
+        "sources": [
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordCatalogTest.java",
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.java",
+          "src/test/java/dev/starcore/starcore/war/PeaceTreatyPersistenceContractTest.java"
+        ],
+        "source_sha256": {
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordCatalogTest.java": "f57598267e5b183b4d6779464d54ffedb0cc9dc5a01698c2de244b39810d3b95",
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.java": "44971e299fbd08476b97c7b14a2c8d0d6ae267f1c43758af798c960760695c69",
+          "src/test/java/dev/starcore/starcore/war/PeaceTreatyPersistenceContractTest.java": "f19fb048feb761dc23da33666ce50397e8ce79b9c67cec8f2723ebba146bba3b"
+        },
+        "arguments": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-test-02.args",
+          "bytes": 5258,
+          "sha256": "7aee872c16e2fe45001c98074d1e9ee0c689db57fb47fc76e76d66227b67d51c"
+        },
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-test-02.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "class_manifest": [
+          {
+            "path": "dev/starcore/starcore/war/LegacyMilitaryRecordCatalogTest.class",
+            "sha256": "8823b7d69ab7771729bf0c2299e1ab53cc6353e122ef8f8407a8647962db49da"
+          },
+          {
+            "path": "dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.class",
+            "sha256": "50ba3e7a5cdef61d74653faa54757b988642af57ff5876f25fdefc50082c5461"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyPersistenceContractTest.class",
+            "sha256": "081348af12fbd08094988856f3cce52b4d653bc7f33ecbc0d3f861243a7598e3"
+          }
+        ],
+        "all_changed_sources_compiled": true,
+        "fresh_class_bytes_equal_final_test_classpath": true
+      }
+    },
+    "formatting": {
+      "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-legacy-military-records-format-01.log",
+      "bytes": 2176,
+      "sha256": "6a4f031a43252669fe3676ff46f11b4de341f28d47bc5f09a969e190078244b5"
+    },
+    "api": {
+      "baseline_update_used": false,
+      "source_baseline": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\docs\\api\\starcore-api-v1.txt",
+        "bytes": 339441,
+        "sha256": "d758cfabc32cc27b6fb18bd1be835131eb4bd1bd8b1a32e09099b20525b8d1df"
+      }
+    }
+  },
+  "replay": {
+    "method": "independent Git indexes, all replayed blobs verified; reverse replay equals base tree",
+    "directory": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-replay-01.index",
+    "forward_check": true,
+    "reverse_check": true,
+    "diff_check": true,
+    "forward_tree": "13cd286984425b4eaedc7ad915193f9ae530eaf0",
+    "reverse_tree": "fcc78ac4704a2432b2c24c305d504fa6d5077c8b",
+    "all_src_file_count": 3912,
+    "src_api_pom_aggregate_sha256": "a3834eb1a4f75992a09084e2a1d295e3544ed859e27c9cabe52824f4ffcd60d4",
+    "all_source_bytes_equal_after_lf_normalization": true
+  },
+  "capture_evidence": {
+    "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-capture-01.json",
+    "bytes": 850542,
+    "sha256": "2ee1158d865787c277ade8e7b1c87e7ad7f654158b7877f933372e03ea1bf0da"
+  },
+  "scope": {
+    "legacy_records_keyed_by_original_restriction_id": true,
+    "all_records_for_same_nation_preserved_and_strongest_active_selected": true,
+    "inactive_legacy_records_retained": true,
+    "detached_legacy_queries": true,
+    "conflicting_or_foreign_record_identity_rejected": true,
+    "raw_json_types_numbers_and_full_uuid_fields_validated": true,
+    "legacy_sidecar_original_nation_key_preserved": true,
+    "orphan_or_corrupt_legacy_military_sidecars_rejected": true,
+    "legacy_restriction_migration_or_army_growth_enforcement": false,
+    "new_release_jars_or_review_zip": false,
+    "full_clean_build": false,
+    "actual_mysql_server_tested": false,
+    "sql_multiprocess_tested": false,
+    "server_started": false,
+    "world_or_player_saves_modified": false,
+    "all_stages_complete": false
+  },
+  "runtime": {
+    "jdk": "21.0.13.1+2",
+    "maven": "3.9.16",
+    "test_batches_serial": true,
+    "javac_heap_mib": 96,
+    "surefire_in_process_heap_mib": 96,
+    "processors": 1,
+    "gc": "SerialGC",
+    "mockito_explicit_agent": true
+  },
+  "excluded_attempts": [],
+  "excluded_compilation_attempts": [
+    {
+      "label": "legacy-military-records-main-01",
+      "reason": "Native allocation exhausted while opening dependency archives",
+      "log": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-main-01.log",
+        "bytes": 3585,
+        "sha256": "41713c4911822e6dafaf80f62d1caad96c34dfe4c17fd9828897872861abc510"
+      },
+      "included_in_final_pass_total": false
+    },
+    {
+      "label": "legacy-military-records-test-01",
+      "reason": "Native metaspace commit failed under system memory pressure",
+      "log": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-test-01.log",
+        "bytes": 377,
+        "sha256": "8785431d94429c1a13a70171ccb5882cdcc966cf522d8dfdcbbf2a1121af4a7b"
+      },
+      "included_in_final_pass_total": false
+    }
+  ],
+  "known_open": [
+    "This checkpoint preserves legacy restriction records and validates their ownership and fields. It does not adopt those records into Army, infer historical demobilization, enable legacy lifting, or implement a startup growth gate.",
+    "STATE supersedes stale sidecar keys for the same treaty. An orphan legacy military sidecar requires independent original treaty evidence; it is rejected rather than discarded.",
+    "Tests use real file/SQLite storage and Bukkit/scheduler doubles. Composition reruns selected acceptance methods, not all existing fault matrices.",
+    "Legacy military migration, siege sources and receivers, lease/reparation/tribute/loan money, navy transport/ports, wounded return, doctrine, budget rollover/cancel, other module authorization/thread/lifecycle and archival remain open.",
+    "Foundation witness is not write-ahead and cannot detect restoration of authority plus all witness files together.",
+    "Full clean Core build, new artifacts, final Core plus Supply regression, SQL multiprocess/MySQL and user-deferred Paper/Folia acceptance remain open."
+  ]
+}
