@@ -1,0 +1,689 @@
+{
+  "checkpoint": "treaty-reload-development-20261129",
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "base": "9e380d62fd94cdc54f6f703ea09e14f575660f18",
+  "previous_checkpoint": "legacy-military-records-development-20261129",
+  "patch": {
+    "path": "docs/upstream/development/treaty-reload-20261129.patch",
+    "bytes": 5249182,
+    "sha256": "7aaf8f6eebaec0d35b3fffaeeb081883eb27feb982e1ab43be5762784efcb397",
+    "file_diffs": 447
+  },
+  "source_changes_since_previous_checkpoint": [
+    {
+      "path": "src/main/java/dev/starcore/starcore/module/war/command/WarCommand.java",
+      "bytes": 51451,
+      "sha256": "30ce5a3db87c287c7e12a9325265a3f590a1d069d22ba04e6412a60df5d19be8",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/PeaceTreatyPersistence.java",
+      "bytes": 17794,
+      "sha256": "56523252dbb1a66aab6179f4be9846bd06394231c98376f75b9646d0fa348081",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/main/java/dev/starcore/starcore/war/PeaceTreatyService.java",
+      "bytes": 100646,
+      "sha256": "1d3393e8b2b20bb1e33dc65b1092abed9b0dee0278db2443765f6bb50d5e7ea5",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/module/war/command/WarCommandTreatyRecoveryTest.java",
+      "bytes": 17135,
+      "sha256": "ec834ce6e9ae396e9759abd669f2d93739faf3433359b8b554a2d9e9ce1a65ee",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.java",
+      "bytes": 13309,
+      "sha256": "574c1b20b5c0479a45e50efb698f6334634a4454b5b4767d19588c6bde3cd0ae",
+      "exists_in_previous_checkpoint": true
+    },
+    {
+      "path": "src/test/java/dev/starcore/starcore/war/PeaceTreatyServiceContractTest.java",
+      "bytes": 44313,
+      "sha256": "dc8b398f5650d14442649dc630d41b9eb94a59c711897f534e79a569055dc659",
+      "exists_in_previous_checkpoint": true
+    }
+  ],
+  "validation": {
+    "tests": 461,
+    "suites": 23,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "deduplicated_by_class_and_case_name": true,
+    "batch_totals_match_xml_and_logs": true,
+    "batches": [
+      {
+        "name": "records",
+        "label": "treaty-reload-records-02",
+        "tests": 45,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.LegacyMilitaryRecordCatalogTest",
+            "tests": 13,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-records-02\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordCatalogTest.xml",
+              "bytes": 23443,
+              "sha256": "55796a81328797dabc24b1b3b0f9fb78d8f2b6f2c9ac710c147f12535896fa77"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.LegacyMilitaryRecordPersistenceTest",
+            "tests": 15,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-records-02\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordPersistenceTest.xml",
+              "bytes": 28132,
+              "sha256": "16208cc8496def9d43d6320cc5a9d511af20c2f07802d497d702d3752876c2f9"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyPersistenceContractTest",
+            "tests": 17,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-records-02\\TEST-dev.starcore.starcore.war.PeaceTreatyPersistenceContractTest.xml",
+              "bytes": 25350,
+              "sha256": "28f48d9160cb463db354fdd76d4943d34965528f1985cf937c24db8fd761dafa"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-records-02.log",
+          "bytes": 6584,
+          "sha256": "667ee2142830a4cf7b4b8e9358cb284d83d03c1dff4679bddad1c667caf6ed5f"
+        }
+      },
+      {
+        "name": "contracts",
+        "label": "treaty-reload-contracts-02",
+        "tests": 217,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.module.war.command.WarCommandPeaceTreatyTest",
+            "tests": 72,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.module.war.command.WarCommandPeaceTreatyTest.xml",
+              "bytes": 34438,
+              "sha256": "1ec8b17f883c21762425a8fe6df3b5cba7bf47223b09bf504c459da7a750f86a"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.module.war.command.WarCommandTreatyRecoveryTest",
+            "tests": 42,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.module.war.command.WarCommandTreatyRecoveryTest.xml",
+              "bytes": 29160,
+              "sha256": "92372b299b9514d90ea3837f988213655aefda76fddb3802946f65548c0ac1a0"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyBatchTest",
+            "tests": 24,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.war.PeaceTreatyBatchTest.xml",
+              "bytes": 25541,
+              "sha256": "489a694f83a8c94924196e051b584cdf5df661efae59c03ca6bc05969de425d7"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyRetirementIntegrationTest",
+            "tests": 16,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.war.PeaceTreatyRetirementIntegrationTest.xml",
+              "bytes": 58036,
+              "sha256": "c7161a9c77ea7c139c27290d3f07385acf86a5542467cd0b9d40a94dc907e500"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyServiceContractTest",
+            "tests": 28,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.war.PeaceTreatyServiceContractTest.xml",
+              "bytes": 57196,
+              "sha256": "5071469c820d29d96d304452bcb2361427e27e3de48fd3fcc6779e387a18bcff"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatySettlementDurabilityTest",
+            "tests": 3,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.war.PeaceTreatySettlementDurabilityTest.xml",
+              "bytes": 23149,
+              "sha256": "04577faa5a1c46d59a1efd94e311787a69e0aafa0aab404ed79f36efd941690d"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyStateCodecTest",
+            "tests": 14,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.war.PeaceTreatyStateCodecTest.xml",
+              "bytes": 24088,
+              "sha256": "846bed3f01630975bfac35d7f86601ca5f55454982fe66cd4c69933b4a97f088"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-contracts-02\\TEST-dev.starcore.starcore.war.PeaceTreatyTest.xml",
+              "bytes": 24230,
+              "sha256": "738fcdf107d05d4656af7ce95a42ff687f02fd48847f165b64cbc5ad94f7bb06"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-contracts-02.log",
+          "bytes": 63464,
+          "sha256": "bbad6b789be20cc5036409af66d0d8da64c22e548e329de2df882c5c1076e983"
+        }
+      },
+      {
+        "name": "lifting",
+        "label": "treaty-reload-lifting-01",
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.MilitaryTreatyLiftProductionTest",
+            "tests": 24,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-lifting-01\\TEST-dev.starcore.starcore.war.MilitaryTreatyLiftProductionTest.xml",
+              "bytes": 88352,
+              "sha256": "ff343c95e77d890c052c2dfea3c12e9bcacbc33e51e512227b1ed6a5f77e742c"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-lifting-01.log",
+          "bytes": 61311,
+          "sha256": "6fee73043fc911a3e65b36600976f5fb8b02fbb38a0b7de4d9b87035f8ce0e74"
+        }
+      },
+      {
+        "name": "composition",
+        "label": "treaty-reload-composition-01",
+        "tests": 82,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.CuboidTreatyProductionTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-composition-01\\TEST-dev.starcore.starcore.war.CuboidTreatyProductionTest.xml",
+              "bytes": 32851,
+              "sha256": "05339f19ca54159c5814e30d8f2a96b0eb465dd0b5f40e089f42448c5464b6a4"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.FoundationTreatyProductionTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-composition-01\\TEST-dev.starcore.starcore.war.FoundationTreatyProductionTest.xml",
+              "bytes": 32871,
+              "sha256": "c33fbfa1742d9e0133f3daa67463bad04e16e1261c23a4c8649a9dd096cc22fc"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.MilitaryTreatyProductionTest",
+            "tests": 64,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-composition-01\\TEST-dev.starcore.starcore.war.MilitaryTreatyProductionTest.xml",
+              "bytes": 216370,
+              "sha256": "9751bf89e5ac69dd0459f488d7faee7459f9858a9f9d0ee9fe71bbb58ed18659"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.MixedFoundationTreatyProductionTest",
+            "tests": 12,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-composition-01\\TEST-dev.starcore.starcore.war.MixedFoundationTreatyProductionTest.xml",
+              "bytes": 56889,
+              "sha256": "5e99db0249780f2162d0513834215dae8f138b95f95a98fcebd560b76801596f"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.war.MixedTerritoryTreatyProductionTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-composition-01\\TEST-dev.starcore.starcore.war.MixedTerritoryTreatyProductionTest.xml",
+              "bytes": 27945,
+              "sha256": "d54e71000a5c4938d6977d248c4798657012ffc31e9c5238de770715ccdcd505"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-composition-01.log",
+          "bytes": 231889,
+          "sha256": "e6b8f223418172adcd68f671d091eb75fb8902eefea87c555a4e5eadd2ced66d"
+        }
+      },
+      {
+        "name": "persistence",
+        "label": "treaty-reload-persistence-01",
+        "tests": 31,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.api.PublicApiCompatibilityTest",
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-persistence-01\\TEST-dev.starcore.starcore.api.PublicApiCompatibilityTest.xml",
+              "bytes": 21692,
+              "sha256": "69924709cef714833449fa1d424f525883f68a7c40cd9e8ddf88b16d6ac91838"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.AsyncPersistenceFailureTest",
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-persistence-01\\TEST-dev.starcore.starcore.core.persistence.AsyncPersistenceFailureTest.xml",
+              "bytes": 23631,
+              "sha256": "2d0a2831ddc5cebd1b6ebf325c665ccd19b1ad7d731504e25fe6737c3bbb5db6"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.AtomicFilePersistenceCoverageTest",
+            "tests": 22,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-persistence-01\\TEST-dev.starcore.starcore.core.persistence.AtomicFilePersistenceCoverageTest.xml",
+              "bytes": 24701,
+              "sha256": "6d5fa3a9fdcf995334b2790ff387b77ee3f5f1f12a1bb743470a8af980a770ee"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.AtomicFilePersistenceTest",
+            "tests": 5,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-persistence-01\\TEST-dev.starcore.starcore.core.persistence.AtomicFilePersistenceTest.xml",
+              "bytes": 22388,
+              "sha256": "44d3cd5f1f37c045bb5073dee4d99bedd42c2a2f1491b4fd8495caa59934f188"
+            }
+          },
+          {
+            "name": "dev.starcore.starcore.core.persistence.PersistenceServiceAtomicRecoveryTest",
+            "tests": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-persistence-01\\TEST-dev.starcore.starcore.core.persistence.PersistenceServiceAtomicRecoveryTest.xml",
+              "bytes": 21938,
+              "sha256": "f396014ac748f67ed22412ee69f06175a69408dc31d63600e691e8b7e89696bc"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-persistence-01.log",
+          "bytes": 4217,
+          "sha256": "9369320955300c83433d285f1ecfdcea81c4e36729b8c6355195b3645406636a"
+        }
+      },
+      {
+        "name": "protocol",
+        "label": "treaty-reload-protocol-01",
+        "tests": 62,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.TreatyOperationEndToEndTest",
+            "tests": 62,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "report": {
+              "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-final-reports\\treaty-reload-protocol-01\\TEST-dev.starcore.starcore.war.TreatyOperationEndToEndTest.xml",
+              "bytes": 247318,
+              "sha256": "1d240d4415a4a6081e6a720dfffe70e510294656f29f6e02f1eb5420a514514b"
+            }
+          }
+        ],
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-protocol-01.log",
+          "bytes": 206252,
+          "sha256": "35d5781fd7a6d3b281b39c17963fe876a9cb7ee09a186f1c254715c25362c7e0"
+        }
+      }
+    ],
+    "compilation": {
+      "main": {
+        "label": "treaty-reload-main-02",
+        "kind": "main",
+        "baseline": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-capture-01.json",
+        "source_count": 3,
+        "class_count": 8,
+        "sources": [
+          "src/main/java/dev/starcore/starcore/module/war/command/WarCommand.java",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyPersistence.java",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyService.java"
+        ],
+        "source_sha256": {
+          "src/main/java/dev/starcore/starcore/module/war/command/WarCommand.java": "30ce5a3db87c287c7e12a9325265a3f590a1d069d22ba04e6412a60df5d19be8",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyPersistence.java": "56523252dbb1a66aab6179f4be9846bd06394231c98376f75b9646d0fa348081",
+          "src/main/java/dev/starcore/starcore/war/PeaceTreatyService.java": "1d3393e8b2b20bb1e33dc65b1092abed9b0dee0278db2443765f6bb50d5e7ea5"
+        },
+        "arguments": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-main-02.args",
+          "bytes": 5129,
+          "sha256": "6cbb54917446933359ed5b44da830ecfc483f2a296c78d986a0a18830cba2f68"
+        },
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-main-02.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "class_manifest": [
+          {
+            "path": "dev/starcore/starcore/module/war/command/WarCommand.class",
+            "sha256": "c962f60e27878384a10f2e57db3692740591984a5c7e961439083660d568ce37"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyPersistence.class",
+            "sha256": "e781da11e7843231b3769392280d8daf68fd81621b02ea8cc560bbc927bd8c7d"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$MilitaryRestriction.class",
+            "sha256": "400d01ce5f7255c86e8eca139b158ae82bf4c3830e594d359cfd8d5eed2738b4"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$PeaceTreatyConfig.class",
+            "sha256": "c1fcc1d77794fdb29933ec6631ed1001d2c0c5389e160b5f2bab42b4f7129b0b"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$PoliticalRestriction.class",
+            "sha256": "66c57b8e77b8d1c5884b3986dac165058276aaa4eef44c51683cb86810667c34"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$ResourceTributeRecord.class",
+            "sha256": "578c4c4ddf07614e4a6f1449ccd252fa39c8b7cedef2da74950e030c9c17e1c4"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService$TreatyOperation.class",
+            "sha256": "07ef5f3ee61cf1563ac29f9a88e756b388ee620a2dc4959c933428d101598d14"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyService.class",
+            "sha256": "a500f71bcd4d40342d5a666ca78901c6cc60d3d0524b9e66aee5f25d908b1c97"
+          }
+        ],
+        "all_changed_sources_compiled": true,
+        "fresh_class_bytes_equal_final_test_classpath": true
+      },
+      "test": {
+        "label": "treaty-reload-test-02",
+        "kind": "test",
+        "baseline": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\legacy-military-records-capture-01.json",
+        "source_count": 3,
+        "class_count": 4,
+        "sources": [
+          "src/test/java/dev/starcore/starcore/module/war/command/WarCommandTreatyRecoveryTest.java",
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.java",
+          "src/test/java/dev/starcore/starcore/war/PeaceTreatyServiceContractTest.java"
+        ],
+        "source_sha256": {
+          "src/test/java/dev/starcore/starcore/module/war/command/WarCommandTreatyRecoveryTest.java": "ec834ce6e9ae396e9759abd669f2d93739faf3433359b8b554a2d9e9ce1a65ee",
+          "src/test/java/dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.java": "574c1b20b5c0479a45e50efb698f6334634a4454b5b4767d19588c6bde3cd0ae",
+          "src/test/java/dev/starcore/starcore/war/PeaceTreatyServiceContractTest.java": "dc8b398f5650d14442649dc630d41b9eb94a59c711897f534e79a569055dc659"
+        },
+        "arguments": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-test-02.args",
+          "bytes": 5256,
+          "sha256": "abf2d1824fab1251d2dd10094faa656e51ffac32f2cafd1c2c81864552f71d36"
+        },
+        "log": {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-test-02.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "class_manifest": [
+          {
+            "path": "dev/starcore/starcore/module/war/command/WarCommandTreatyRecoveryTest.class",
+            "sha256": "7c2e91915d563a96613a9d44e54173b2ea419eb3242473f371495ad656514b3a"
+          },
+          {
+            "path": "dev/starcore/starcore/war/LegacyMilitaryRecordPersistenceTest.class",
+            "sha256": "58ac4ba4820b0b1082f466cbea589ccfd3d3c6abb42448d6fb3a17118e231ce3"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyServiceContractTest$Protocol.class",
+            "sha256": "baee3f42fae08cec5a5ab2d0419f0b67593d6b6e55578a032c19b15700c8b54a"
+          },
+          {
+            "path": "dev/starcore/starcore/war/PeaceTreatyServiceContractTest.class",
+            "sha256": "3015679f041ae15aa738b19d96cebf2880c642d534e5cc4d3d4f9c2c3ba1991e"
+          }
+        ],
+        "all_changed_sources_compiled": true,
+        "fresh_class_bytes_equal_final_test_classpath": true
+      }
+    },
+    "formatting": {
+      "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-format-02.log",
+      "bytes": 1709,
+      "sha256": "a25aca34dea2c032724b3cf63200d5c0ebd3a7af7b2cd07ef519094da4017406"
+    },
+    "api": {
+      "baseline_update_used": false,
+      "source_baseline": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\docs\\api\\starcore-api-v1.txt",
+        "bytes": 339441,
+        "sha256": "d758cfabc32cc27b6fb18bd1be835131eb4bd1bd8b1a32e09099b20525b8d1df"
+      }
+    }
+  },
+  "replay": {
+    "method": "independent Git indexes, all replayed blobs verified; reverse replay equals base tree",
+    "directory": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-replay-01.index",
+    "forward_check": true,
+    "reverse_check": true,
+    "diff_check": true,
+    "forward_tree": "8ded98a84880bf1fd35345c0ca74891999d0d8f6",
+    "reverse_tree": "fcc78ac4704a2432b2c24c305d504fa6d5077c8b",
+    "all_src_file_count": 3912,
+    "src_api_pom_aggregate_sha256": "d9440be891db57828fd139f53bda677a765ed5b764674d599169b5a199a15919",
+    "all_source_bytes_equal_after_lf_normalization": true
+  },
+  "capture_evidence": {
+    "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-capture-01.json",
+    "bytes": 850011,
+    "sha256": "678dd84677cd2719100e3515378f6269f24b1edb1888b950a1d5699199663c65"
+  },
+  "scope": {
+    "parsed_inventory_staged_before_publication": true,
+    "failed_reload_rejects_public_queries_and_mutations": true,
+    "query_generation_detects_interleaved_complete_reload": true,
+    "storage_selection_pinned_and_confirmed_during_reload": true,
+    "successful_reload_replaces_indexes_and_removes_stale_records": true,
+    "administrator_reload_command_permission_and_service_checked": true,
+    "unavailable_inventory_completion_returns_empty_suggestions": true,
+    "new_release_jars_or_review_zip": false,
+    "full_clean_build": false,
+    "actual_mysql_server_tested": false,
+    "sql_multiprocess_tested": false,
+    "server_started": false,
+    "world_or_player_saves_modified": false,
+    "all_stages_complete": false
+  },
+  "runtime": {
+    "jdk": "21.0.13.1+2",
+    "maven": "3.9.16",
+    "test_batches_serial": true,
+    "javac_heap_mib": 96,
+    "surefire_in_process_heap_mib": 96,
+    "processors": 1,
+    "gc": "SerialGC",
+    "mockito_explicit_agent": true
+  },
+  "excluded_attempts": [
+    {
+      "label": "treaty-reload-records-01",
+      "reason": "Superseded by complete storage selection checks and administrator reload command",
+      "report_directory": "target/treaty-reload-initial-reports/treaty-reload-records-01",
+      "log": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-records-01.log",
+        "bytes": 6555,
+        "sha256": "d6e7fa8ded470eafb9c0a7f224eca538ec940e822ab80e6fa79e405bab1aac2c"
+      },
+      "reports": [
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-records-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordCatalogTest.xml",
+          "bytes": 23443,
+          "sha256": "0ecf20a052e61b6b09bacf1c4fa1a7f6d7a3e844c6dff1a53389368f35818441"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-records-01\\TEST-dev.starcore.starcore.war.LegacyMilitaryRecordPersistenceTest.xml",
+          "bytes": 28110,
+          "sha256": "d90a5628346e549c1af6e135bedb15eebd1a9a7d93ee8e54dca9df9397d85ed0"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-records-01\\TEST-dev.starcore.starcore.war.PeaceTreatyPersistenceContractTest.xml",
+          "bytes": 25341,
+          "sha256": "042eccd6bc08f441440410e0fa39b83790d968af2689c59e0dc27f771e259806"
+        }
+      ],
+      "included_in_final_pass_total": false
+    },
+    {
+      "label": "treaty-reload-contracts-01",
+      "reason": "Superseded by complete storage selection checks and administrator reload command",
+      "report_directory": "target/treaty-reload-initial-reports/treaty-reload-contracts-01",
+      "log": {
+        "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target-treaty-reload-contracts-01.log",
+        "bytes": 62537,
+        "sha256": "77d204b00dc37bb7a27fa4fe601abfd2f1fd384a9f54e2bdfd5c44466be39c24"
+      },
+      "reports": [
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.module.war.command.WarCommandPeaceTreatyTest.xml",
+          "bytes": 34438,
+          "sha256": "4a46d6bdf3af4d91bd80f35ac13087e453a1804de7bbb42849ba0d3925cab6c5"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.module.war.command.WarCommandTreatyRecoveryTest.xml",
+          "bytes": 27537,
+          "sha256": "35bef1e04e305368cc0cc7ac103c7b4b9060bea660a26215dd9191c12318b0ea"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyBatchTest.xml",
+          "bytes": 25541,
+          "sha256": "eb06323e55a0c2591ad8dc0a5bce71a3ef6f8b5d12b2c8e6001ed2688dae3819"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyRetirementIntegrationTest.xml",
+          "bytes": 57836,
+          "sha256": "aded8b6a1afb35ad653a52680473ad81bd38e16a32c8236e83fd9f0379946b0c"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyServiceContractTest.xml",
+          "bytes": 56233,
+          "sha256": "75c10d6cc0100564ae4b0a0e1448c343d542cbd0f82eba80ce5e97a12afe7764"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatySettlementDurabilityTest.xml",
+          "bytes": 23146,
+          "sha256": "ca3e158157ba187d14f5baa3d3d227442702622b9f643b2971f13e307a0d815b"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyStateCodecTest.xml",
+          "bytes": 24090,
+          "sha256": "a63714ff41c30adbf2b6cd43eaa4273fe73b404e1e0fa48b290884d17d0d4393"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\starsupply-deps\\starcore-folia\\target\\treaty-reload-initial-reports\\treaty-reload-contracts-01\\TEST-dev.starcore.starcore.war.PeaceTreatyTest.xml",
+          "bytes": 24233,
+          "sha256": "46f283a2c56d55f264aea4e1f2c6eea48d36cabe4074a648a2733e5a60cd92c1"
+        }
+      ],
+      "included_in_final_pass_total": false
+    }
+  ],
+  "excluded_compilation_attempts": [],
+  "known_open": [
+    "This checkpoint fixes aggregate reload publication and query availability. Legacy military adoption and Army growth enforcement remain separate unfinished work.",
+    "Reload failure and in-flight query tests inject storage/service faults. Existing file/SQLite persistence, military production fault matrices and treaty end-to-end tests are rerun against the final classes.",
+    "Composition includes the entire military production suite and selected complete acceptance methods for the four territory combinations.",
+    "Bukkit/scheduler use doubles. No actual server crash, SQL multiprocess or MySQL validation is claimed.",
+    "Legacy military migration, siege sources and receivers, lease/reparation/tribute/loan money, navy transport/ports, wounded return, doctrine, budget rollover/cancel, other module authorization/thread/lifecycle and archival remain open.",
+    "Foundation witness cannot detect restoration of authority plus all witness files together and has no pending write-ahead candidate.",
+    "Full clean Core build, new artifacts, final Core plus Supply regression and user-deferred Paper/Folia acceptance remain open."
+  ]
+}
