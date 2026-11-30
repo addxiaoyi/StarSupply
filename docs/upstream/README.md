@@ -1,5 +1,11 @@
 # StarCore 攻城财政依赖与部署生命周期修复
 
+2026-12-01 最新开发检查点为 [War 持久安装与来源连续性 T25](development/WAR-INSTALLATION.md)。War 独立持久见证绑定真实安装路径、后端、实际数据库与来源 UUID/正 revision/checksum，selection 先发布，每次借用 SQL 连接复验，已绑定 SQL 预检早于 generic bootstrap。读取验证或 authority 发布/确认故障须成功显式 load 才清除锁存，旧 draft 四元 token 与未来 authority/witness revision 预留共同保留。最终 69 批 1,433 项、68 个套件通过，8 个生产源与 19 个测试源空目录编译，470 文件累计补丁独立正反应用与全部 3,934 个 src 核对一致。[验证证据](../verification/workspace-war-installation-development-20261130.json)
+
+见证没有 write-ahead 保证，authority 与全部 witness 同步回退无法检测，跨后端迁移仍待认证。旧军限 REVIEW 人工处置、权限化旧限制解除与其余资金/玩法/模块/归档继续开发。全部阶段继续进行，新成品、全仓构建、最终组合回归、SQL 多进程/MySQL 及用户暂缓的实服/客户端验收仍待完成。
+
+以下 T24 及更早内容记录历史检查点，已包含在 T25 累计补丁中。
+
 2026-11-30 最新开发检查点为 [Army 旧军限持久观察与扩军准入 T24](development/ARMY-LEGACY-MILITARY.md)。schema10 持久保留完整来源和首次原证据，核验旧上限及原生精确证明，接通新扣款与承诺增长准入、原号已付款结清、旧构造器和 War 启动尾部恢复。最终 29 批 1,869 项、82 个套件通过，17 个生产源与 18 个测试源空目录编译，461 文件累计补丁独立正反应用与全部 3,926 个 src 核对一致。[验证证据](../verification/workspace-army-legacy-development-20261130.json)
 
 旧军限 `REVIEW` 人工处置、权限化旧限制解除、历史完整性、安装见证和后端迁移连续性仍开放。全部阶段继续进行，新成品、全仓构建、最终组合回归及用户暂缓的实服/客户端验收仍待完成。
