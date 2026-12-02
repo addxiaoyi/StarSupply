@@ -1,6 +1,26 @@
 # StarSupply 开发进度与换设备交接
 
-更新日期为 2026-12-01。接续分支为 `codex/strategic-logistics`，仓库为 <https://github.com/addxiaoyi/StarSupply>。
+更新日期为 2026-12-02。接续分支为 `codex/strategic-logistics`，仓库为 <https://github.com/addxiaoyi/StarSupply>。
+
+换设备从 StarSupply 的 `codex/strategic-logistics` 克隆。当前最新可移植源码仍是 T25，提交为 `185222eabc9be7ce4878e9a402b17bd8642671df`。T26 的 StarCore 源码还在原设备上的未提交工作树，没有同步到 GitHub；本次交接只补充了部分回归记录，不能据此认定 T26 完成。T26 已核对范围和限制见 [T26 局部回归交接](upstream/development/T26-PARTIAL-HANDOFF-20261202.md) 及[机器摘要](../verification/t26-partial-validation-20261202.json)。
+
+新设备的 PowerShell 操作：
+
+```powershell
+git clone --branch codex/strategic-logistics https://github.com/addxiaoyi/StarSupply.git StarSupply
+Set-Location StarSupply
+Get-Content -Encoding UTF8 docs/HANDOFF.md
+```
+
+要把 T25 应用到 StarCore，在新设备克隆 StarCore 完整历史，检出 T25 补丁登记的固定基点，再按以下方式应用累计补丁。不要把它叠加到其他阶段补丁上。
+
+```powershell
+git clone https://github.com/addxiaoyi/StarCore.git StarCore
+Set-Location StarCore
+git switch --detach 9e380d62fd94cdc54f6f703ea09e14f575660f18
+git apply --check ..\StarSupply\docs\upstream\development\war-installation-20261130.patch
+git apply ..\StarSupply\docs\upstream\development\war-installation-20261130.patch
+```
 
 2026-12-01 最新开发检查点为 [War 持久安装与来源连续性 T25](upstream/development/WAR-INSTALLATION.md)。War 独立持久见证绑定真实安装路径、后端、实际数据库与来源 UUID/正 revision/checksum，selection 先发布，每次借用 SQL 连接复验，已绑定 SQL 预检早于 generic bootstrap。读取验证或 authority 发布/确认故障须成功显式 load 才清除锁存，旧 draft 四元 token 与未来 authority/witness revision 预留共同保留。最终 69 批 1,433 项、68 个套件通过，8 个生产源与 19 个测试源空目录编译，470 文件累计补丁独立正反应用与全部 3,934 个 src 核对一致。[验证证据](verification/workspace-war-installation-development-20261130.json)
 

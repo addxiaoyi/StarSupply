@@ -1,0 +1,211 @@
+{
+  "checkpoint": "t26-partial-validation-20261202",
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "scope": "Five selected passing batches only. This does not establish complete T26 source or full project validation.",
+  "starcore_worktree": {
+    "repository": "https://github.com/addxiaoyi/StarCore.git",
+    "base_head": "f769e62799e769a18fe51305b545869a17f80cd1",
+    "branch": null,
+    "shallow": true,
+    "t25_base": "9e380d62fd94cdc54f6f703ea09e14f575660f18",
+    "t25_base_is_ancestor": false,
+    "changed_tracked_files": 372,
+    "untracked_entries": 457,
+    "validation_stage_directories": 72,
+    "total_heap_mib": 96,
+    "gc": "SerialGC",
+    "active_processors": 1,
+    "batch_results": [
+      {
+        "batch": "t26-peace-contracts-03",
+        "status": "passed",
+        "started_at_utc": "2026-12-02T14:57:29.965196+00:00",
+        "finished_at_utc": "2026-12-02T14:58:10.891665+00:00",
+        "heap_mib": 96,
+        "gc": "SerialGC",
+        "active_processors": 1,
+        "return_code": 0,
+        "baseline_sha256": "16eb857d15a292bc43128186bd6e8af0bd1e5b3d304159c35da79da603ecb644",
+        "runner_sha256": "47a01ddf9153ee887e23e7c1bb6e389e0cf0ec1a68b71c103d4242ef66f92c0a",
+        "log_sha256": "ad9ac4009fc51a1600feeea053f3d443099a588cd89a06729ed7a0595269bc38",
+        "tests": 45,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyPersistenceContractTest",
+            "tests": 17,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "dev.starcore.starcore.war.PeaceTreatyServiceContractTest",
+            "tests": 28,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ],
+        "reports": [
+          {
+            "file": "TEST-dev.starcore.starcore.war.PeaceTreatyPersistenceContractTest.xml",
+            "sha256": "af2abcf01e5f419c5287086293e673bfdc4fc51f9432c31081775a9eb8b07b25"
+          },
+          {
+            "file": "TEST-dev.starcore.starcore.war.PeaceTreatyServiceContractTest.xml",
+            "sha256": "b578dced7a79cbd96a8ace8428a4e2f2da5a29fc21f20cc0fa7dcb8dc63c122f"
+          }
+        ]
+      },
+      {
+        "batch": "t26-command-legacy-02",
+        "status": "passed",
+        "started_at_utc": "2026-12-02T05:22:47.366824+00:00",
+        "finished_at_utc": "2026-12-02T05:23:27.343623+00:00",
+        "heap_mib": 96,
+        "gc": "SerialGC",
+        "active_processors": 1,
+        "return_code": 0,
+        "baseline_sha256": "16eb857d15a292bc43128186bd6e8af0bd1e5b3d304159c35da79da603ecb644",
+        "runner_sha256": "47a01ddf9153ee887e23e7c1bb6e389e0cf0ec1a68b71c103d4242ef66f92c0a",
+        "log_sha256": "ff892d6316e3afa0fab7c7af3c0e5330260aee61c21ffb8a54eeec9f6cbce84b",
+        "tests": 37,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.module.war.command.WarCommandLegacyMilitaryRecoveryTest",
+            "tests": 37,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ],
+        "reports": [
+          {
+            "file": "TEST-dev.starcore.starcore.module.war.command.WarCommandLegacyMilitaryRecoveryTest.xml",
+            "sha256": "f1fd74d9e5c68acb031b2b80170701ccdf87e3ac1d764d628705a4f0770ecbd9"
+          }
+        ]
+      },
+      {
+        "batch": "t26-retirement-01",
+        "status": "passed",
+        "started_at_utc": "2026-12-02T05:26:05.318563+00:00",
+        "finished_at_utc": "2026-12-02T05:26:42.954803+00:00",
+        "heap_mib": 96,
+        "gc": "SerialGC",
+        "active_processors": 1,
+        "return_code": 0,
+        "baseline_sha256": "16eb857d15a292bc43128186bd6e8af0bd1e5b3d304159c35da79da603ecb644",
+        "runner_sha256": "47a01ddf9153ee887e23e7c1bb6e389e0cf0ec1a68b71c103d4242ef66f92c0a",
+        "log_sha256": "638cd66339196518841c176772893355e6497e65042da6cb51c649e0772e1d32",
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.war.WarRetirementTest",
+            "tests": 23,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ],
+        "reports": [
+          {
+            "file": "TEST-dev.starcore.starcore.war.WarRetirementTest.xml",
+            "sha256": "c73b95a586427809ca9f5a8418494c1e5df9e2f706d5aec76b47cd6afe1fc797"
+          }
+        ]
+      },
+      {
+        "batch": "t26-runtime-regression-01",
+        "status": "passed",
+        "started_at_utc": "2026-12-02T05:28:47.338437+00:00",
+        "finished_at_utc": "2026-12-02T05:29:16.461951+00:00",
+        "heap_mib": 96,
+        "gc": "SerialGC",
+        "active_processors": 1,
+        "return_code": 0,
+        "baseline_sha256": "16eb857d15a292bc43128186bd6e8af0bd1e5b3d304159c35da79da603ecb644",
+        "runner_sha256": "47a01ddf9153ee887e23e7c1bb6e389e0cf0ec1a68b71c103d4242ef66f92c0a",
+        "log_sha256": "c378725078dd5970be6249597784b04ec31d0ed1b8cb0e16f3a795d9f6954e50",
+        "tests": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.module.army.ArmyLegacyMilitaryCompatibilityTest",
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "name": "dev.starcore.starcore.module.army.ArmyLegacyMilitaryRuntimeTest",
+            "tests": 14,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ],
+        "reports": [
+          {
+            "file": "TEST-dev.starcore.starcore.module.army.ArmyLegacyMilitaryCompatibilityTest.xml",
+            "sha256": "af76f22a857cb7424308cbf433565d2b84d8287bd30ce5c87b41a0355622dfcf"
+          },
+          {
+            "file": "TEST-dev.starcore.starcore.module.army.ArmyLegacyMilitaryRuntimeTest.xml",
+            "sha256": "4f86fc23c072ba179e2deaed2892d38f15cb7e80172cfcc71cc0e39048e504dc"
+          }
+        ]
+      },
+      {
+        "batch": "t26-army-adapter-regression-01",
+        "status": "passed",
+        "started_at_utc": "2026-12-02T05:31:39.625226+00:00",
+        "finished_at_utc": "2026-12-02T05:32:17.969660+00:00",
+        "heap_mib": 96,
+        "gc": "SerialGC",
+        "active_processors": 1,
+        "return_code": 0,
+        "baseline_sha256": "16eb857d15a292bc43128186bd6e8af0bd1e5b3d304159c35da79da603ecb644",
+        "runner_sha256": "47a01ddf9153ee887e23e7c1bb6e389e0cf0ec1a68b71c103d4242ef66f92c0a",
+        "log_sha256": "9fb20f0fe1b6e806b2e767a1648dd2417d7724809ec160b7ee714707ae939a03",
+        "tests": 18,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "suites": [
+          {
+            "name": "dev.starcore.starcore.module.army.storage.authority.ArmyBattleInterventionStorageTest",
+            "tests": 18,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ],
+        "reports": [
+          {
+            "file": "TEST-dev.starcore.starcore.module.army.storage.authority.ArmyBattleInterventionStorageTest.xml",
+            "sha256": "7b2576aa8b401e068343e508bcec00b8d320f0842fcaf250bcdf272b7c742a73"
+          }
+        ]
+      }
+    ]
+  },
+  "totals": {
+    "tests": 138,
+    "suites": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}
