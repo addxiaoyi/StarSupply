@@ -2,7 +2,7 @@
 
 更新日期为 2026-12-02。接续分支为 `codex/strategic-logistics`，仓库为 <https://github.com/addxiaoyi/StarSupply>。
 
-换设备从 StarSupply 的 `codex/strategic-logistics` 克隆。当前最新可移植源码仍是 T25，提交为 `185222eabc9be7ce4878e9a402b17bd8642671df`。T26 的 StarCore 源码还在原设备上的未提交工作树，没有同步到 GitHub；本次交接只补充了部分回归记录，不能据此认定 T26 完成。T26 已核对范围和限制见 [T26 局部回归交接](upstream/development/T26-PARTIAL-HANDOFF-20261202.md) 及[机器摘要](../verification/t26-partial-validation-20261202.json)。
+换设备从 StarSupply 的 `codex/strategic-logistics` 克隆。可移植 T25 检查点提交为 `185222eabc9be7ce4878e9a402b17bd8642671df`。T26 StarCore 源码快照现已推到 StarCore 的独立 WIP 分支 `codex/t26-wip-handoff-20261202`，提交 `ce4052837d1582ade3d3853d5425482cb09e9ee5`。该快照基于 StarCore `main` 的 `f769e62799e769a18fe51305b545869a17f80cd1`，不是已验证的 T25 后继，也未完成 T26 全阶段验收。先克隆 T25 交接资料与 StarCore WIP 工作树，按 [T26 局部回归交接](upstream/development/T26-PARTIAL-HANDOFF-20261202.md) 核对后续方向。已核实的局部回归机器摘要见[这里](../verification/t26-partial-validation-20261202.json)。
 
 新设备的 PowerShell 操作：
 
@@ -12,15 +12,15 @@ Set-Location StarSupply
 Get-Content -Encoding UTF8 docs/HANDOFF.md
 ```
 
-要把 T25 应用到 StarCore，在新设备克隆 StarCore 完整历史，检出 T25 补丁登记的固定基点，再按以下方式应用累计补丁。不要把它叠加到其他阶段补丁上。
+克隆 StarCore WIP 快照到另一个工作目录：
 
 ```powershell
-git clone https://github.com/addxiaoyi/StarCore.git StarCore
-Set-Location StarCore
-git switch --detach 9e380d62fd94cdc54f6f703ea09e14f575660f18
-git apply --check ..\StarSupply\docs\upstream\development\war-installation-20261130.patch
-git apply ..\StarSupply\docs\upstream\development\war-installation-20261130.patch
+git clone --branch codex/t26-wip-handoff-20261202 https://github.com/addxiaoyi/StarCore.git StarCore-T26-WIP
+Set-Location StarCore-T26-WIP
+git log -1 --oneline
 ```
+
+不要将 T25 累计补丁直接叠加到这个 WIP 分支。两者的 Git 基点不同，继续开发前需要逐项核对和整合阶段源码。若要独立恢复 T25，使用其文档登记的固定基点和累计补丁，并放在另一个工作树。
 
 2026-12-01 最新开发检查点为 [War 持久安装与来源连续性 T25](upstream/development/WAR-INSTALLATION.md)。War 独立持久见证绑定真实安装路径、后端、实际数据库与来源 UUID/正 revision/checksum，selection 先发布，每次借用 SQL 连接复验，已绑定 SQL 预检早于 generic bootstrap。读取验证或 authority 发布/确认故障须成功显式 load 才清除锁存，旧 draft 四元 token 与未来 authority/witness revision 预留共同保留。最终 69 批 1,433 项、68 个套件通过，8 个生产源与 19 个测试源空目录编译，470 文件累计补丁独立正反应用与全部 3,934 个 src 核对一致。[验证证据](verification/workspace-war-installation-development-20261130.json)
 
