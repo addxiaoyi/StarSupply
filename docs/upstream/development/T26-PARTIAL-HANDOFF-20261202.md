@@ -8,7 +8,7 @@ StarCore WIP 源码快照已推到分支 `codex/t26-wip-handoff-20261202`，提�
 
 该分支是便于设备迁移的源码快照，不是完成的 T26 补丁或发布候选。它以浅克隆的 StarCore `main` 提交 `f769e62799e769a18fe51305b545869a17f80cd1` 为基线，而 T25 固定基点 `9e380d62fd94cdc54f6f703ea09e14f575660f18` 不是该 HEAD 的祖先。因此不要把 T25 补丁直接应用到 WIP 分支，也不要将此快照描述为 T25 的已验证后继。`target/t26-proposed` 与 `target/t26-validation` 被 `.gitignore` 排除，没有随 WIP 推送。
 
-原设备的 `C:\Users\Administrator\Documents\starsupply-deps\starcore-folia` 工作树以浅克隆的 StarCore `main` 提交 `f769e62799e769a18fe51305b545869a17f80cd1` 为基线，T25 固定基点 `9e380d62fd94cdc54f6f703ea09e14f575660f18` 不是该 HEAD 的祖先。该工作树有 372 个已修改跟踪文件和 457 个未跟踪项，覆盖多阶段源码与测试。它不能直接作为 T25 后的已验证累计补丁，也没有被加入本次 StarSupply 推送。
+原设备的 StarCore 工作树以浅克隆的 StarCore `main` 提交 `f769e62799e769a18fe51305b545869a17f80cd1` 为基线，T25 固定基点 `9e380d62fd94cdc54f6f703ea09e14f575660f18` 不是该 HEAD 的祖先。该工作树有 372 个已修改跟踪文件和 457 个未跟踪项，覆盖多阶段源码与测试。它不能直接作为 T25 后的已验证累计补丁，也没有被加入本次 StarSupply 推送。
 
 原设备上的 `target/t26-proposed` 与 `target/t26-validation` 未纳入 GitHub。验证目录中有 72 个阶段目录，发布记录包含编译 class 和备份，不是可移植源码增量。不能仅凭这些日志重建完整 T26。
 

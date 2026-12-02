@@ -300,6 +300,8 @@ git log -1 --oneline
 
 ## 新设备获取与构建
 
+本节后续命令说明 StarSupply 插件的历史构建和运行环境。继续 T26 时，应从上面的 `codex/t26-wip-handoff-20261202` 分支开始，不要用本节的 StarCore 固定提交和历史补丁流程覆盖 WIP 工作树。
+
 ```powershell
 git clone --branch codex/strategic-logistics https://github.com/addxiaoyi/StarSupply.git
 Set-Location StarSupply
